@@ -30,11 +30,16 @@ function stubContext() {
 function setup() {
   const dir = mkdtempSync(join(tmpdir(), 'magpie-panel-'))
   const settingsPath = join(dir, 'settings.json')
+  // 隔离宿主环境：测试假设没装 magpie，不要读到主机上真实安装的 ~/.local/bin/magpie。
+  const savedHome = process.env.MAGPIE_HOME
+  process.env.MAGPIE_HOME = dir
   const { ctx, panels, cleanups } = stubContext()
   apply(ctx, { settingsPath, autoStart: false })
   const panel = panels[0]
   const dispose = () => {
     for (const cleanup of cleanups) cleanup()
+    if (savedHome === undefined) delete process.env.MAGPIE_HOME
+    else process.env.MAGPIE_HOME = savedHome
     rmSync(dir, { recursive: true, force: true })
   }
   return { panel, settingsPath, dispose }

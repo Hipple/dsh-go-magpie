@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/dsh-go-magpie"><img alt="NPM v1.4.0" src="https://img.shields.io/badge/NPM-V1.4.0-6366F1?style=for-the-badge&labelColor=1E1B4B"></a>
+  <a href="https://www.npmjs.com/package/dsh-go-magpie"><img alt="NPM v1.5.0" src="https://img.shields.io/badge/NPM-V1.5.0-6366F1?style=for-the-badge&labelColor=1E1B4B"></a>
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/LICENSE-MIT-10B981?style=for-the-badge&labelColor=064E3B"></a>
   <a href="package.json"><img alt="Node 22+" src="https://img.shields.io/badge/NODE-22%2B-F59E0B?style=for-the-badge&labelColor=451A03"></a>
 </p>
@@ -28,6 +28,7 @@ dsh-go-magpie 是为 DSH Go 打造的 magpie 安装与部署插件。它在 DSH 
 ## 运行要求
 
 - DSH Go，引擎运行于 Linux 环境（手机内置 Ubuntu，或具备等效环境的主机）。
+- DSH 0.2.1-rc.2 至 0.3.x（见 `package.json` 的 `engines.dsh`）；DSH 0.3 起要求 Node.js 24.9 或更高版本。
 - Node.js 22.19 或更高版本（见 `package.json` 的 `engines.node`）。
 - 首次安装需要网络，安装脚本从 `https://usemagpie.ai/install.sh` 获取。
 

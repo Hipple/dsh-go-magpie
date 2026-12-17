@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-magpie",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Installs magpie inside DSH Go's built-in Ubuntu environment and keeps its gateway (or gateway plus web console) running, with a native settings panel.",
   "license": "MIT",
   "type": "module",
@@ -26,7 +26,7 @@
   },
   "engines": {
     "node": ">=22.19",
-    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   },
   "keywords": [
     "dsh",

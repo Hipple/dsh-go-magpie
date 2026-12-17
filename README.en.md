@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/dsh-go-magpie"><img alt="NPM v1.4.0" src="https://img.shields.io/badge/NPM-V1.4.0-6366F1?style=for-the-badge&labelColor=1E1B4B"></a>
+  <a href="https://www.npmjs.com/package/dsh-go-magpie"><img alt="NPM v1.5.0" src="https://img.shields.io/badge/NPM-V1.5.0-6366F1?style=for-the-badge&labelColor=1E1B4B"></a>
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/LICENSE-MIT-10B981?style=for-the-badge&labelColor=064E3B"></a>
   <a href="package.json"><img alt="Node 22+" src="https://img.shields.io/badge/NODE-22%2B-F59E0B?style=for-the-badge&labelColor=451A03"></a>
 </p>
@@ -28,6 +28,7 @@ dsh-go-magpie is a magpie installation and deployment plugin built for DSH Go. I
 ## Requirements
 
 - DSH Go, with the engine running on Linux (the phone's built-in Ubuntu, or a host with an equivalent environment).
+- DSH 0.2.1-rc.2 through 0.3.x (see `engines.dsh` in `package.json`); DSH 0.3 requires Node.js 24.9 or later.
 - Node.js 22.19 or later (see `engines.node` in `package.json`).
 - Network access for the first install; the installer is fetched from `https://usemagpie.ai/install.sh`.
 
